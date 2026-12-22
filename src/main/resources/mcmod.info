@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "palettefix",
+    "name": "PaletteFix",
+    "description": "Fixes the 1.12.2 crash 'The value X is not in the specified inclusive range of 0 to Y' (BitArray.setAt / BlockStateContainer.onResize) that wipes chunk sections with more than 256 distinct block states when block ids are high.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": [],
+    "credits": "",
+    "dependencies": []
+  }
+]

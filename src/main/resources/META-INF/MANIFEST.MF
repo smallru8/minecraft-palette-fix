@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+FMLCorePlugin: palettefix.core.PaletteFixLoadingPlugin
+FMLCorePluginContainsFMLMod: true
